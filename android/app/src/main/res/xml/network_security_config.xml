@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">api-maps.yandex.ru</domain>
+        <domain includeSubdomains="true">maps.yandex.net</domain>
+        <domain includeSubdomains="true">core-renderer-geo.maps.yandex.net</domain>
+        <domain includeSubdomains="true">mobile.maps.yandex.net</domain>
+    </domain-config>
+</network-security-config>
