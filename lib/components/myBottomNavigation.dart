@@ -27,7 +27,7 @@ class MyBottomNavigation extends StatelessWidget {
           GButton(icon: Icons.home, text: "Главная",),
           GButton(icon: Icons.add_business_outlined, text: "АЗС",),
           GButton(icon: Icons.map_outlined, text: "Карта",),
-          GButton(icon: Icons.qr_code, text: "Бонусы")
+          GButton(icon: Icons.qr_code, text: "Бонусы"),
         ]
       ),
     );

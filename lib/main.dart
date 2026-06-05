@@ -6,14 +6,16 @@ import 'package:flutter/material.dart';
 import 'package:flutter_application_2/pages/qr_page.dart';
 import 'package:flutter_application_2/pages/scan_page.dart';
 import 'package:flutter_application_2/pages/test_page.dart';
-
-import 'package:yandex_maps_mapkit_lite/init.dart' as init;
+// import 'package:yandex_maps_mapkit_lite/init.dart' as init;
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  final mapkitApiKey = String.fromEnvironment('MAPKIT_API_KEY');
-  await init.initMapkit(apiKey: mapkitApiKey);
+  // final mapkitApiKey = String.fromEnvironment('MAPKIT_API_KEY');
+  // await init.initMapkit(
+  //   apiKey: "3aef1d18-3ecf-4a35-a5fb-a91163cf8d90",
+  //   locale: "ru_RU",
+  // );
   runApp(MyApp());
 }
 

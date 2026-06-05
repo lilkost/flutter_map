@@ -13,8 +13,9 @@ dependencies:
   http: ^1.2.1
   url_launcher: 6.3.2
   sheet: ^1.0.0
-  yandex_maps_mapkit_lite:
-    version: ^4.24.0-beta
+  yandex_mapkit: ^4.2.1
+  geolocator: ^14.0.2
+  # flutter_native_splash: ^2.4.7
   
 dev_dependencies:
   flutter_test:
@@ -27,3 +28,10 @@ flutter:
 
   assets:
     - lib/images/
+
+# flutter_native_splash:
+#   color: #c4c4c4
+#   fullscreen: true
+#   image: lib/images/loading.png
+#   android: true
+#   ios: true
